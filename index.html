@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SRM Trichy Campus</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+  <!-- Navigation Bar -->
+  <header>
+    <div class="container">
+      <h1>SRM Trichy Campus</h1>
+      <nav>
+        <ul id="navLinks">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#departments">Departments</a></li>
+          <li><a href="#campus-life">Campus Life</a></li>
+          <li><a href="#facilities">Facilities</a></li>
+          <li><a href="#events">Events</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div id="menuToggle" onclick="toggleMenu()">☰</div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Slider -->
+  <section id="home">
+    <div class="slider">
+      <div class="slide active" style="
+            background-image: url(&quot;https://source.unsplash.com/1600x600/?university,campus&quot;);
+          ">
+        <div class="slide-content">
+          <h2>Welcome to SRM Trichy Campus</h2>
+          <p>Excellence in education, innovation, and research</p>
+          <button onclick="scrollToSection('about')">Learn More</button>
+        </div>
+      </div>
+      <div class="slide" style="
+            background-image: url(&quot;https://source.unsplash.com/1600x600/?library,india&quot;);
+          ">
+        <div class="slide-content">
+          <h2>World-Class Library</h2>
+          <p>Access to millions of books and digital journals</p>
+        </div>
+      </div>
+      <div class="slide" style="
+            background-image: url(&quot;https://source.unsplash.com/1600x600/?students,india&quot;);
+          ">
+        <div class="slide-content">
+          <h2>Vibrant Campus Life</h2>
+          <p>Join clubs, cultural festivals, and sports activities</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <div class="container">
+      <h2>About SRM Trichy Campus</h2>
+      <p>
+        SRM Trichy Campus, established in 2010, is a part of the prestigious
+        SRM Group of Institutions. Our mission is to provide world-class
+        education, cutting-edge research facilities, and holistic student
+        development.
+      </p>
+      <p>
+        We have highly qualified faculty, modern laboratories, and
+        collaborations with leading international universities. Our focus is
+        not only on academics but also on innovation, entrepreneurship, and
+        societal impact.
+      </p>
+
+  </section>
+
+  <!-- Courses Section -->
+  <section id="courses">
+    <div class="container">
+      <h2>Our Courses</h2>
+      <div class="cards">
+        <div class="card">
+          <img src="https://source.unsplash.com/400x200/?engineering" alt="B.Tech" />
+          <h3>B.Tech</h3>
+          <p>
+            Undergraduate programs in multiple engineering streams, including
+            AI, CSE, ECE, and Mechanical.
+          </p>
+        </div>
+        <div class="card">
+          <img src="https://source.unsplash.com/400x200/?mba,india" alt="MBA" />
+          <h3>MBA</h3>
+          <p>
+            Master of Business Administration programs in Leadership, Finance,
+            Marketing, and HR.
+          </p>
+        </div>
+        <div class="card">
+          <img src="https://source.unsplash.com/400x200/?phd,india" alt="PhD" />
+          <h3>PhD</h3>
+          <p>
+            Research-focused programs in Engineering, Management, and Science
+            disciplines.
+          </p>
+        </div>
+        <div class="card">
+          <img src="https://source.unsplash.com/400x200/?science,india" alt="Arts & Science" />
+          <h3>Arts & Science</h3>
+          <p>
+            Undergraduate and postgraduate programs in Sciences, Humanities,
+            and Social Sciences.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Departments Section -->
+  <section id="departments">
+    <div class="container">
+      <h2>Departments</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Computer Science & Engineering</h3>
+          <p>
+            Specializing in AI, Machine Learning, Cybersecurity, and Software
+            Development.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Mechanical Engineering</h3>
+          <p>Focus on Design, Manufacturing, Robotics, and Automation.</p>
+        </div>
+        <div class="card">
+          <h3>Electrical & Electronics Engineering</h3>
+          <p>
+            Power systems, Embedded Systems, and Renewable Energy research.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Management Studies</h3>
+          <p>
+            Business Management, Marketing, HR, and Entrepreneurship programs.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Humanities & Social Sciences</h3>
+          <p>
+            Programs in Psychology, Economics, Languages, and Cultural
+            Studies.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Campus Life Section -->
+  <section id="campus-life">
+    <div class="container">
+      <h2>Campus Life</h2>
+      <p>
+        SRM Trichy provides a vibrant campus environment with student clubs,
+        cultural festivals, sports competitions, and community engagement
+        opportunities. Our campus ensures holistic development beyond
+        academics.
+      </p>
+      <div class="cards">
+        <div class="card">
+          <h3>Sports & Fitness</h3>
+          <p>
+            Modern gym, indoor/outdoor sports facilities, and tournaments.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Cultural Clubs</h3>
+          <p>Music, dance, drama, and arts communities.</p>
+        </div>
+        <div class="card">
+          <h3>Hostels & Cafeteria</h3>
+          <p>
+            Comfortable hostels, mess facilities, and healthy food options.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Facilities Section -->
+  <section id="facilities">
+    <div class="container">
+      <h2>Facilities</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Library & Research Labs</h3>
+          <p>Digital library and specialized research labs for innovation.</p>
+        </div>
+        <div class="card">
+          <h3>Innovation Centers</h3>
+          <p>
+            Centers for AI, Robotics, IoT, and Entrepreneurship incubation.
+          </p>
+        </div>
+        <div class="card">
+          <h3>IT & Labs</h3>
+          <p>
+            High-tech labs, maker spaces, and collaborative learning
+            environments.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Medical & Health</h3>
+          <p>On-campus health facilities and emergency care services.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Events Section -->
+  <section id="events">
+    <div class="container">
+      <h2>Upcoming Events</h2>
+      <div class="event-carousel">
+        <div class="event-card">
+          <h3>Annual Tech Fest</h3>
+          <p>March 2026</p>
+        </div>
+        <div class="event-card">
+          <h3>Cultural Festival</h3>
+          <p>April 2026</p>
+        </div>
+        <div class="event-card">
+          <h3>Entrepreneurship Workshop</h3>
+          <p>May 2026</p>
+        </div>
+        <div class="event-card">
+          <h3>Research Conference</h3>
+          <p>June 2026</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section id="testimonials">
+    <div class="container">
+      <h2>What Our Students Say</h2>
+      <div class="testimonial-cards">
+        <div class="testimonial-card">
+          <p>
+            "SRM Trichy provided me with opportunities to excel in both
+            academics and extracurriculars. The faculty is amazing!"
+          </p>
+          <h4>- Riya S.</h4>
+        </div>
+        <div class="testimonial-card">
+          <p>
+            "The research labs and innovation centers helped me start my own
+            project in AI."
+          </p>
+          <h4>- Arjun K.</h4>
+        </div>
+        <div class="testimonial-card">
+          <p>
+            "Campus life is very vibrant. Cultural and sports events keep
+            students motivated."
+          </p>
+          <h4>- Priya M.</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <div class="video">
+    <iframe width="860" height="415" src="https://www.youtube.com/embed/CFXUxcX2BM0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+    </iframe>
+  </div>
+
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="email" id="email" placeholder="Your Email" required />
+        <textarea id="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+      <p id="formMessage"></p>
+      <div id="map">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3912.123456!2d78.678901!3d10.678901!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x123456789abcdef!2sSRM+Trichy!5e0!3m2!1sen!2sin!4v1600000000000"
+          width="100%" height="300" style="border: 0" allowfullscreen loading="lazy">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 SRM Trichy Campus. All Rights Reserved.</p>
+    <div class="social">
+      <a href="https://www.facebook.com/srmist.trichy/" target="_blank">Facebook</a>
+      <a href="https://www.instagram.com/srmist.trichy/?hl=en" target="_blank">Instagram</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
